@@ -1,0 +1,399 @@
+[
+ {
+  "aliases": [
+   "Water",
+   "Aqua",
+   "Purified water"
+  ],
+  "name": "Water",
+  "category": "solvent",
+  "function": "The base that dissolves the other ingredients",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Glycerin",
+   "Glycerine",
+   "Glycerol"
+  ],
+  "name": "Glycerin",
+  "category": "humectant",
+  "function": "Draws moisture into skin",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Hyaluronic acid",
+   "Sodium hyaluronate"
+  ],
+  "name": "Hyaluronic acid",
+  "category": "humectant",
+  "function": "Helps skin attract and hold water",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Niacinamide"
+  ],
+  "name": "Niacinamide",
+  "category": "skin-conditioning active",
+  "function": "Vitamin B3; supports the skin barrier",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Phenoxyethanol"
+  ],
+  "name": "Phenoxyethanol",
+  "category": "preservative",
+  "function": "Keeps the product free from germ growth",
+  "limit_may_apply": true,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Parfum",
+   "Fragrance",
+   "Perfume"
+  ],
+  "name": "Fragrance",
+  "category": "fragrance",
+  "function": "Adds scent; can irritate some skin",
+  "limit_may_apply": true,
+  "caution": true,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Tocopherol",
+   "Tocopheryl acetate"
+  ],
+  "name": "Vitamin E",
+  "category": "antioxidant",
+  "function": "Antioxidant that also soothes skin",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Cetyl alcohol",
+   "Cetearyl alcohol"
+  ],
+  "name": "Fatty alcohol",
+  "category": "emollient",
+  "function": "Softens skin and thickens creams",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Stearic acid"
+  ],
+  "name": "Stearic acid",
+  "category": "emulsifier",
+  "function": "Thickens and helps oil and water mix",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Dimethicone"
+  ],
+  "name": "Dimethicone",
+  "category": "emollient",
+  "function": "Silicone that makes skin feel smooth",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Carbomer"
+  ],
+  "name": "Carbomer",
+  "category": "thickener",
+  "function": "Thickens the product into a gel",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Citric acid"
+  ],
+  "name": "Citric acid",
+  "category": "pH adjuster",
+  "function": "Adjusts the acidity of the product",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Propylene glycol",
+   "Butylene glycol"
+  ],
+  "name": "Glycol",
+  "category": "humectant",
+  "function": "Holds moisture and carries other ingredients",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Panthenol"
+  ],
+  "name": "Panthenol",
+  "category": "skin-conditioning active",
+  "function": "Vitamin B5; soothes and moisturises",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Allantoin"
+  ],
+  "name": "Allantoin",
+  "category": "skin-conditioning active",
+  "function": "Soothes and softens skin",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Aloe barbadensis leaf juice",
+   "Aloe vera",
+   "Aloe barbadensis"
+  ],
+  "name": "Aloe vera",
+  "category": "plant extract",
+  "function": "Soothing, water-rich plant juice",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Xanthan gum"
+  ],
+  "name": "Xanthan gum",
+  "category": "thickener",
+  "function": "Thickens the product",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Disodium EDTA"
+  ],
+  "name": "Disodium EDTA",
+  "category": "chelating agent",
+  "function": "Helps keep the product stable",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Sodium lauryl sulfate",
+   "Sodium laureth sulfate"
+  ],
+  "name": "Sulfate cleanser",
+  "category": "surfactant",
+  "function": "Makes foam and lifts dirt and oil",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Cocamidopropyl betaine"
+  ],
+  "name": "Cocamidopropyl betaine",
+  "category": "surfactant",
+  "function": "Makes foam and helps cleanse",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Salicylic acid"
+  ],
+  "name": "Salicylic acid",
+  "category": "exfoliating active",
+  "function": "Exfoliates and helps clear pores",
+  "limit_may_apply": true,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Zinc oxide",
+   "Titanium dioxide"
+  ],
+  "name": "Mineral sunscreen filter",
+  "category": "UV filter",
+  "function": "Sits on skin and blocks UV light",
+  "limit_may_apply": true,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Petrolatum",
+   "Mineral oil",
+   "Paraffinum liquidum"
+  ],
+  "name": "Petrolatum or mineral oil",
+  "category": "occlusive",
+  "function": "Seals in moisture",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Butyrospermum parkii butter",
+   "Shea butter"
+  ],
+  "name": "Shea butter",
+  "category": "emollient",
+  "function": "Rich plant butter that softens skin",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Cocos nucifera oil",
+   "Coconut oil"
+  ],
+  "name": "Coconut oil",
+  "category": "plant oil",
+  "function": "Softens and conditions",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Sodium chloride",
+   "Salt"
+  ],
+  "name": "Salt",
+  "category": "mineral",
+  "function": "Adds taste in food; thickens some cleansers",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Sugar",
+   "Sucrose"
+  ],
+  "name": "Sugar",
+  "category": "sweetener",
+  "function": "Adds sweetness",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Palm oil",
+   "Palmolein"
+  ],
+  "name": "Palm oil",
+  "category": "edible oil",
+  "function": "Fat used for frying and crunch",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Wheat flour",
+   "Maida",
+   "Refined wheat flour"
+  ],
+  "name": "Wheat flour",
+  "category": "flour",
+  "function": "Base of baked foods; contains gluten",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Millet flour"
+  ],
+  "name": "Millet flour",
+  "category": "flour",
+  "function": "Whole-grain base of baked or fried foods",
+  "limit_may_apply": false,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ },
+ {
+  "aliases": [
+   "Raising agent",
+   "Sodium bicarbonate",
+   "INS 500"
+  ],
+  "name": "Raising agent",
+  "category": "raising agent",
+  "function": "Helps the dough rise",
+  "limit_may_apply": true,
+  "caution": false,
+  "sources": [],
+  "source_note": "No regulatory source loaded yet. Each source needs: organisation, document link, section, publication date, last-verified date."
+ }
+]
